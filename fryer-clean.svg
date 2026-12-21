@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 467">
+<defs>
+<linearGradient id="s"><stop stop-color="#777f82"/><stop offset=".2" stop-color="#c4c9c9"/><stop offset=".39" stop-color="#f2f2ec"/><stop offset=".72" stop-color="#b6bfc0"/><stop offset="1" stop-color="#727c80"/></linearGradient>
+<linearGradient id="l" x2="0" y2="1"><stop stop-color="#929da0"/><stop offset=".35" stop-color="#e2e6e1"/><stop offset="1" stop-color="#7b8588"/></linearGradient>
+<radialGradient id="v" r="75%"><stop offset=".5" stop-opacity="0"/><stop offset="1" stop-color="#182326" stop-opacity=".6"/></radialGradient>
+<pattern id="tile" width="96" height="72" patternUnits="userSpaceOnUse"><rect width="96" height="72" fill="#cccac1" stroke="#8f948d" stroke-width="3"/></pattern>
+<pattern id="wire" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#2d3436" stroke="#abb2b3" stroke-width="1.5"/></pattern>
+<g id="unit"><path d="M0 158l26-59h150l20 59z" fill="#323c40" stroke="#657175" stroke-width="5"/><path d="M14 154l19-48h136l14 48z" fill="url(#wire)" stroke="#b4b9b6" stroke-width="3"/><path d="M87 151l3-34h20l3 34M100 115l-9-38" stroke="#b8c0be" stroke-width="6" fill="none"/><path d="M91 77L76 20" stroke="#203537" stroke-width="17" stroke-linecap="round"/>
+<g transform="translate(23 238)"><rect width="159" height="59" rx="4" fill="#253237" stroke="#d8dede" stroke-width="3"/><rect x="8" y="9" width="60" height="31" rx="3" fill="#111a1a"/><text x="15" y="33" font-family="monospace" font-size="24" fill="#efb949">OFF</text><circle cx="92" cy="29" r="16" fill="#101719" stroke="#98a0a0" stroke-width="3"/><path d="M92 29v-12" stroke="white" stroke-width="3"/><rect x="124" y="12" width="21" height="34" rx="3" fill="#8e372b"/><path d="M129 17h11" stroke="#ed8674" stroke-width="3"/></g></g></defs>
+<rect width="720" height="467" fill="url(#tile)"/><path d="M0 153h720v314H0Z" fill="url(#l)"/><path d="M0 198h720v269H0Z" fill="url(#s)"/><path d="M0 261h720M0 280h720M0 300h720" stroke="#454c4d" stroke-width="7"/>
+<rect x="139" y="35" width="442" height="84" rx="5" fill="url(#s)" stroke="#505b60" stroke-width="3"/><path d="M155 63h410v16H155z" fill="#465154"/><path d="M160 70h400" stroke="#161a1a" stroke-width="11" stroke-dasharray="4 6"/>
+<path d="M91 181l49-90h440l49 90v286H91Z" fill="url(#s)" stroke="#515b5f" stroke-width="4"/><path d="M91 181h538v27H91Z" fill="url(#l)"/><path d="M99 210h522v121H99Z" fill="url(#s)" stroke="#646968" stroke-width="2"/><use href="#unit" x="133"/><use href="#unit" x="386"/>
+<rect x="325" y="243" width="70" height="32" rx="5" fill="#263637"/><text x="332" y="264" font-family="Arial" font-weight="bold" font-size="14" fill="#ffce37">JChicken</text>
+<path d="M95 343h530v124H95Z" fill="url(#s)" stroke="#495152" stroke-width="4"/><path d="M359 345v122" stroke="#495354" stroke-width="4"/><path d="M280 369h53m55 0h53" stroke="#324045" stroke-width="15"/>
+<rect width="720" height="467" fill="url(#v)"/></svg>
